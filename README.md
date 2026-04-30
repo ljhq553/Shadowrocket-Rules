@@ -1,1 +1,1 @@
-# Shadowrocket-Rules
+# Shadowrocket 规则文件
